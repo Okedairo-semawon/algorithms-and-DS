@@ -19,6 +19,8 @@ const twoSum = (nums, target) => {
 
 console.log(twoSum([2, 7, 11, 15], 9));
 
+// solve question 1 in 0logn
+
 // question 2
 // Write a JavaScript function that accepts an array of numbers and returns the largest number.
 
@@ -56,7 +58,7 @@ const findSecondLargestNumber = (numbers) => {
     }
     return secondLargest;
 }
-console.log(findSecondLargestNumber([10, 5, 20, 8, 15]));
+// console.log(findSecondLargestNumber([10, 5, 20, 8, 15]));
 
 // Given an array of numbers, write a JavaScript function that counts how many times each number appears.
 
@@ -75,7 +77,7 @@ const countNumbers = (numbs) => {
     return frequency;
 
 }
-console.log(countNumbers([2, 3, 2, 5, 3, 2, 8]));
+// console.log(countNumbers([2, 3, 2, 5, 3, 2, 8]));
 
 // Given a string, find the first character that appears only once.
 
@@ -138,4 +140,9 @@ const isAnagram = (str1, str2) => {
    
     
 }
-console.log(isAnagram(str1, str2))
+// console.log(isAnagram(str1, str2))
+
+const isStudent = 'true';
+const hasId = 'true';
+
+console.log(isStudent && hasId)
